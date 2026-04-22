@@ -1,280 +1,456 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
-  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
   <title>Atlas Mountain View — Residences & Resort · Marrakech</title>
-  <meta name="description" content="Atlas Mountain View — 62 villas exclusives au coeur de l univers AMV. A 8 minutes du boulevard Mohammed VI."/>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="style.css"/>
+  <meta name="description"
+    content="Atlas Mountain View — 62 villas exclusives au coeur de l univers AMV. A 8 minutes du boulevard Mohammed VI." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Barlow:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
 
-<header class="nav-wrap" id="nav-wrap"><nav class="nav">
-  <a href="index.html" class="nav-logo"><img src="media/logoAMV.webp" alt="AMV" style="height:56px;width:auto;object-fit:contain;filter:brightness(0) invert(1);"/></a>
-  <ul class="nav-links">
-    <li><a href="index.html" class="nav-link nav-link--active" data-i18n="nav.home">ACCUEIL</a></li>
-    <li><a href="#resort" class="nav-link" data-i18n="nav.resort">LE RESORT</a></li>
-    <li><a href="projets.html" class="nav-link" data-i18n="nav.villas">LES VILLAS</a></li>
-    <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">CONTACT</a></li>
-    <li class="nav-sep">—</li>
-    <li><a href="tel:+212770000246" class="nav-link">+212 770 000 246</a></li>
-    <li><a href="#contact" class="nav-link nav-cta" data-i18n="nav.cta">ETRE RAPPELE</a></li>
-  </ul>
-  <button class="nav-burger" id="nav-burger" aria-label="Menu"><span></span><span></span></button>
-</nav></header>
-
-<div class="mob-overlay" id="mob-overlay" aria-hidden="true">
-  <button class="mob-close" id="mob-close">&#10005;</button>
-  <ul class="mob-links">
-    <li><a href="index.html" class="mob-link" data-i18n="mob.home">Accueil</a></li>
-    <li><a href="#resort" class="mob-link" data-i18n="mob.resort">Le Resort</a></li>
-    <li><a href="projets.html" class="mob-link" data-i18n="mob.villas">Les Villas</a></li>
-    <li><a href="#contact" class="mob-link" data-i18n="mob.contact">Contact</a></li>
-    <li><a href="tel:+212770000246" class="mob-link">+212 770 000 246</a></li>
-  </ul>
-</div>
-
-<!-- HERO SLIDER -->
-<section class="slider" id="slider">
-  <div class="slide active" data-index="0"><div class="slide-bg"><img src="media/villa-a-hero.jpg" alt="Villa A" class="slide-img"/></div>
-    <a href="projets/villa-type-a.html" class="slide-bar slide-bar--terra"><div class="slide-bar__ms"><img src="media/logoAMV.webp" alt="AMV" style="height:26px;width:auto;object-fit:contain;filter:invert(1);"/></div><div class="slide-bar__left"><span class="bar-name">Villa Type A/A'</span><span class="bar-location">Marrakech, Atlas</span></div><div class="slide-bar__right"><span class="bar-arrow">&#8599;</span><span class="bar-type">323 m2 · 4 Chambres</span><span class="bar-year">2025</span></div></a></div>
-  <div class="slide" data-index="1"><div class="slide-bg"><img src="media/villa-b-hero.jpg" alt="Villa B" class="slide-img"/></div>
-    <a href="projets/villa-type-b.html" class="slide-bar slide-bar--sage"><div class="slide-bar__ms"><img src="media/logoAMV.webp" alt="AMV" style="height:26px;width:auto;object-fit:contain;filter:invert(1);"/></div><div class="slide-bar__left"><span class="bar-name">Villa Type B/B'</span><span class="bar-location">Marrakech, Atlas</span></div><div class="slide-bar__right"><span class="bar-arrow">&#8599;</span><span class="bar-type">260 m2 · 3 Chambres</span><span class="bar-year">2025</span></div></a></div>
-  <div class="slide" data-index="2"><div class="slide-bg"><img src="media/villa-c-hero.jpg" alt="Villa C" class="slide-img"/></div>
-    <a href="projets/villa-type-c.html" class="slide-bar slide-bar--terra"><div class="slide-bar__ms"><img src="media/logoAMV.webp" alt="AMV" style="height:26px;width:auto;object-fit:contain;filter:invert(1);"/></div><div class="slide-bar__left"><span class="bar-name">Villa Type C/C'</span><span class="bar-location">Marrakech, Atlas</span></div><div class="slide-bar__right"><span class="bar-arrow">&#8599;</span><span class="bar-type">218 m2 · 4 Chambres</span><span class="bar-year">2025</span></div></a></div>
-  <div class="slide" data-index="3"><div class="slide-bg"><img src="media/villa-d-hero.jpg" alt="Villa D" class="slide-img"/></div>
-    <a href="projets/villa-type-d.html" class="slide-bar slide-bar--sage"><div class="slide-bar__ms"><img src="media/logoAMV.webp" alt="AMV" style="height:26px;width:auto;object-fit:contain;filter:invert(1);"/></div><div class="slide-bar__left"><span class="bar-name">Villa Type D/D'</span><span class="bar-location">Marrakech, Atlas</span></div><div class="slide-bar__right"><span class="bar-arrow">&#8599;</span><span class="bar-type">173 m2 · 3 Chambres</span><span class="bar-year">2025</span></div></a></div>
-  <div class="slide" data-index="4"><div class="slide-bg"><img src="media/villa-e-hero.jpg" alt="Villa E" class="slide-img"/></div>
-    <a href="projets/villa-type-e.html" class="slide-bar slide-bar--terra"><div class="slide-bar__ms"><img src="media/logoAMV.webp" alt="AMV" style="height:26px;width:auto;object-fit:contain;filter:invert(1);"/></div><div class="slide-bar__left"><span class="bar-name">Villa Type E/E'</span><span class="bar-location">Marrakech, Atlas</span></div><div class="slide-bar__right"><span class="bar-arrow">&#8599;</span><span class="bar-type">323 m2 · 4 Chambres</span><span class="bar-year">2025</span></div></a></div>
-  <div class="slider-dots" id="slider-dots"></div>
-  <button class="slider-arrow slider-arrow--prev" id="slider-prev"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M13 4L7 10L13 16" stroke="currentColor" stroke-width="1.5"/></svg></button>
-  <button class="slider-arrow slider-arrow--next" id="slider-next"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M7 4L13 10L7 16" stroke="currentColor" stroke-width="1.5"/></svg></button>
-</section>
-
-<!-- STATS BAR -->
-<div class="stats-bar">
-  <div class="stat-item"><span class="stat-item__num">8 min</span><span class="stat-item__label">du centre-ville</span></div>
-  <div class="stat-item"><span class="stat-item__num">62</span><span class="stat-item__label">villas premium</span></div>
-  <div class="stat-item"><span class="stat-item__num">10</span><span class="stat-item__label">residences</span></div>
-  <div class="stat-item"><span class="stat-item__num">100%</span><span class="stat-item__label">securisees</span></div>
-</div>
-
-<!-- ABOUT AMV -->
-<section class="amv-section" data-aos>
-  <div class="amv-section__inner amv-two-col">
-    <div>
-      <span class="section-label">La nouvelle residence premium</span>
-      <h2 class="amv-section__heading">ATLAS MOUNTAIN VIEW</h2>
-      <hr style="width:48px;border:none;border-top:3px solid #5f7e5d;margin:20px 0 24px;"/>
-      <p class="amv-section__sub">Parce que chaque famille a sa propre vision du confort et de l art de vivre, ATLAS MOUNTAIN VIEW est nee comme une residence premium au coeur de Marrakech.</p>
-      <p class="amv-section__sub" style="margin-top:16px;">Une adresse pensee pour ceux qui recherchent l espace, l intimite et l excellence.</p>
-      <ul class="amv-checklist">
-        <li><div><strong>Acces voiture direct</strong><span>Stationnement privatif devant chez soi</span></div></li>
-        <li><div><strong>Villas independantes</strong><span>Plus d espace, plus d intimite, zero sous-sol</span></div></li>
-        <li><div><strong>Jardins genereux</strong><span>De grands espaces exterieurs privatifs amenages</span></div></li>
-        <li><div><strong>Tout en suite</strong><span>Chaque chambre dispose de sa propre salle de bain</span></div></li>
+  <header class="nav-wrap" id="nav-wrap">
+    <nav class="nav">
+      <a href="index.html" class="nav-logo"><img src="media/logoAMV.webp" alt="AMV"
+          style="height:56px;width:auto;object-fit:contain;filter:brightness(0) invert(1);" /></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link nav-link--active" data-i18n="nav.home">ACCUEIL</a></li>
+        <li><a href="#resort" class="nav-link" data-i18n="nav.resort">LE RESORT</a></li>
+        <li><a href="projets.html" class="nav-link" data-i18n="nav.villas">LES VILLAS</a></li>
+        <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">CONTACT</a></li>
+        <li class="nav-sep">—</li>
+        <li><a href="tel:+212770000246" class="nav-link">+212 770 000 246</a></li>
+        <li><a href="#contact" class="nav-link nav-cta" data-i18n="nav.cta">ETRE RAPPELE</a></li>
       </ul>
-      <a href="projets.html" class="btn-green" style="margin-top:36px;">Voir les Villas &#8594;</a>
-    </div>
-    <div><img src="media/villa-a-hero.jpg" alt="Villa AMV" style="width:100%;aspect-ratio:4/3;object-fit:cover;"/></div>
+      <button class="nav-burger" id="nav-burger" aria-label="Menu"><span></span><span></span></button>
+    </nav>
+  </header>
+
+  <div class="mob-overlay" id="mob-overlay" aria-hidden="true">
+    <button class="mob-close" id="mob-close">&#10005;</button>
+    <ul class="mob-links">
+      <li><a href="index.html" class="mob-link" data-i18n="mob.home">Accueil</a></li>
+      <li><a href="#resort" class="mob-link" data-i18n="mob.resort">Le Resort</a></li>
+      <li><a href="projets.html" class="mob-link" data-i18n="mob.villas">Les Villas</a></li>
+      <li><a href="#contact" class="mob-link" data-i18n="mob.contact">Contact</a></li>
+      <li><a href="tel:+212770000246" class="mob-link">+212 770 000 246</a></li>
+    </ul>
   </div>
-</section>
 
-<!-- LE RESORT -->
-<section class="amv-section amv-section--alt" id="resort" data-aos>
-  <div class="amv-section__inner amv-two-col amv-two-col--flip">
-    <div>
-      <span class="section-label">Le Resort</span>
-      <h2 class="amv-section__heading">ATLAS MOUNTAIN VIEW</h2>
-      <hr style="width:48px;border:none;border-top:3px solid #5f7e5d;margin:20px 0 24px;"/>
-      <p class="amv-section__sub">Un resort residentiel unique a Marrakech. Pense comme un veritable eco-village residentiel durable, le projet se compose de 10 residences privees et securisees, reliees par une coulee verte paysagee.</p>
-      <p class="amv-section__sub" style="margin-top:12px;">Face aux majestueuses montagnes de l Atlas, AMV offre un cadre de vie rare ou nature, confort et serenite se rencontrent a seulement 8 minutes du centre-ville.</p>
-      <a href="#resort-equip" class="btn-outline" style="margin-top:32px;">Decouvrir le Resort &#8594;</a>
+  <!-- HERO SLIDER -->
+  <section class="slider" id="slider">
+    <div class="slide active" data-index="0">
+      <div class="slide-bg"><img src="media/villa-a-hero.jpg" alt="Villa A" class="slide-img" /></div>
+      <a href="projets/villa-type-a.html" class="slide-bar slide-bar--terra">
+        <div class="slide-bar__ms"><img src="media/logoAMV.webp" alt="AMV"
+            style="height:26px;width:auto;object-fit:contain;filter:invert(1);" /></div>
+        <div class="slide-bar__left"><span class="bar-name">Villa Type A/A'</span><span class="bar-location">Marrakech,
+            Atlas</span></div>
+        <div class="slide-bar__right"><span class="bar-arrow">&#8599;</span><span class="bar-type">323 m2 · 4
+            Chambres</span><span class="bar-year">2025</span></div>
+      </a>
     </div>
-    <div class="location-map"><img src="media/0.png" alt="Carte situation AMV Marrakech"/></div>
+    <div class="slide" data-index="1">
+      <div class="slide-bg"><img src="media/villa-b-hero.jpg" alt="Villa B" class="slide-img" /></div>
+      <a href="projets/villa-type-b.html" class="slide-bar slide-bar--sage">
+        <div class="slide-bar__ms"><img src="media/logoAMV.webp" alt="AMV"
+            style="height:26px;width:auto;object-fit:contain;filter:invert(1);" /></div>
+        <div class="slide-bar__left"><span class="bar-name">Villa Type B/B'</span><span class="bar-location">Marrakech,
+            Atlas</span></div>
+        <div class="slide-bar__right"><span class="bar-arrow">&#8599;</span><span class="bar-type">260 m2 · 3
+            Chambres</span><span class="bar-year">2025</span></div>
+      </a>
+    </div>
+    <div class="slide" data-index="2">
+      <div class="slide-bg"><img src="media/villa-c-hero.jpg" alt="Villa C" class="slide-img" /></div>
+      <a href="projets/villa-type-c.html" class="slide-bar slide-bar--terra">
+        <div class="slide-bar__ms"><img src="media/logoAMV.webp" alt="AMV"
+            style="height:26px;width:auto;object-fit:contain;filter:invert(1);" /></div>
+        <div class="slide-bar__left"><span class="bar-name">Villa Type C/C'</span><span class="bar-location">Marrakech,
+            Atlas</span></div>
+        <div class="slide-bar__right"><span class="bar-arrow">&#8599;</span><span class="bar-type">218 m2 · 4
+            Chambres</span><span class="bar-year">2025</span></div>
+      </a>
+    </div>
+    <div class="slide" data-index="3">
+      <div class="slide-bg"><img src="media/villa-d-hero.jpg" alt="Villa D" class="slide-img" /></div>
+      <a href="projets/villa-type-d.html" class="slide-bar slide-bar--sage">
+        <div class="slide-bar__ms"><img src="media/logoAMV.webp" alt="AMV"
+            style="height:26px;width:auto;object-fit:contain;filter:invert(1);" /></div>
+        <div class="slide-bar__left"><span class="bar-name">Villa Type D/D'</span><span class="bar-location">Marrakech,
+            Atlas</span></div>
+        <div class="slide-bar__right"><span class="bar-arrow">&#8599;</span><span class="bar-type">173 m2 · 3
+            Chambres</span><span class="bar-year">2025</span></div>
+      </a>
+    </div>
+    <div class="slide" data-index="4">
+      <div class="slide-bg"><img src="media/villa-e-hero.jpg" alt="Villa E" class="slide-img" /></div>
+      <a href="projets/villa-type-e.html" class="slide-bar slide-bar--terra">
+        <div class="slide-bar__ms"><img src="media/logoAMV.webp" alt="AMV"
+            style="height:26px;width:auto;object-fit:contain;filter:invert(1);" /></div>
+        <div class="slide-bar__left"><span class="bar-name">Villa Type E/E'</span><span class="bar-location">Marrakech,
+            Atlas</span></div>
+        <div class="slide-bar__right"><span class="bar-arrow">&#8599;</span><span class="bar-type">323 m2 · 4
+            Chambres</span><span class="bar-year">2025</span></div>
+      </a>
+    </div>
+    <div class="slider-dots" id="slider-dots"></div>
+    <button class="slider-arrow slider-arrow--prev" id="slider-prev"><svg width="20" height="20" viewBox="0 0 20 20"
+        fill="none">
+        <path d="M13 4L7 10L13 16" stroke="currentColor" stroke-width="1.5" />
+      </svg></button>
+    <button class="slider-arrow slider-arrow--next" id="slider-next"><svg width="20" height="20" viewBox="0 0 20 20"
+        fill="none">
+        <path d="M7 4L13 10L7 16" stroke="currentColor" stroke-width="1.5" />
+      </svg></button>
+  </section>
+
+  <!-- STATS BAR -->
+  <div class="stats-bar">
+    <div class="stat-item"><span class="stat-item__num">8 min</span><span class="stat-item__label">du
+        centre-ville</span></div>
+    <div class="stat-item"><span class="stat-item__num">62</span><span class="stat-item__label">villas premium</span>
+    </div>
+    <div class="stat-item"><span class="stat-item__num">10</span><span class="stat-item__label">residences</span></div>
+    <div class="stat-item"><span class="stat-item__num">100%</span><span class="stat-item__label">securisees</span>
+    </div>
   </div>
-</section>
 
-<!-- EQUIPEMENTS Q&A -->
-<section class="amv-section equip-qa-section" id="resort-equip" data-aos>
-  <div class="equip-qa-wrap">
-    <div class="equip-qa-header">
-      <span class="section-label">Equipements</span>
-      <h2 class="amv-section__heading">Qu'offre le resort&nbsp;AMV&nbsp;?</h2>
+  <!-- ABOUT AMV -->
+  <section class="amv-section" data-aos>
+    <div class="amv-section__inner amv-two-col">
+      <div>
+        <span class="section-label">La nouvelle residence premium</span>
+        <h2 class="amv-section__heading">ATLAS MOUNTAIN VIEW</h2>
+        <hr style="width:48px;border:none;border-top:3px solid #5f7e5d;margin:20px 0 24px;" />
+        <p class="amv-section__sub">Parce que chaque famille a sa propre vision du confort et de l art de vivre, ATLAS
+          MOUNTAIN VIEW est nee comme une residence premium au coeur de Marrakech.</p>
+        <p class="amv-section__sub" style="margin-top:16px;">Une adresse pensee pour ceux qui recherchent l espace, l
+          intimite et l excellence.</p>
+        <ul class="amv-checklist">
+          <li>
+            <div><strong>Acces voiture direct</strong><span>Stationnement privatif devant chez soi</span></div>
+          </li>
+          <li>
+            <div><strong>Villas independantes</strong><span>Plus d espace, plus d intimite, zero sous-sol</span></div>
+          </li>
+          <li>
+            <div><strong>Jardins genereux</strong><span>De grands espaces exterieurs privatifs amenages</span></div>
+          </li>
+          <li>
+            <div><strong>Tout en suite</strong><span>Chaque chambre dispose de sa propre salle de bain</span></div>
+          </li>
+        </ul>
+        <a href="projets.html" class="btn-green" style="margin-top:36px;">Voir les Villas &#8594;</a>
+      </div>
+      <div><img src="media/villa-a-hero.jpg" alt="Villa AMV" style="width:100%;aspect-ratio:4/3;object-fit:cover;" />
+      </div>
     </div>
-    <div class="equip-qa">
+  </section>
 
-      <div class="equip-qa__item">
-        <button class="equip-qa__q" aria-expanded="false">
-          <span class="equip-qa__num">01</span>
-          <span class="equip-qa__label">Quels espaces de bien-être sont disponibles&nbsp;?</span>
-          <span class="equip-qa__toggle"><span></span><span></span></span>
-        </button>
-        <div class="equip-qa__a" aria-hidden="true">
-          <p>Spa & Hammam traditionnel, piscines privatives et communes, espaces de relaxation intégrés au cœur de la coulée verte paysagée — pour se ressourcer sans quitter la résidence.</p>
+  <!-- LE RESORT -->
+  <section class="amv-section amv-section--alt" id="resort" data-aos>
+    <div class="amv-section__inner amv-two-col amv-two-col--flip">
+      <div>
+        <span class="section-label">Le Resort</span>
+        <h2 class="amv-section__heading">ATLAS MOUNTAIN VIEW</h2>
+        <hr style="width:48px;border:none;border-top:3px solid #5f7e5d;margin:20px 0 24px;" />
+        <p class="amv-section__sub">Un resort residentiel unique a Marrakech. Pense comme un veritable eco-village
+          residentiel durable, le projet se compose de 10 residences privees et securisees, reliees par une coulee verte
+          paysagee.</p>
+        <p class="amv-section__sub" style="margin-top:12px;">Face aux majestueuses montagnes de l Atlas, AMV offre un
+          cadre de vie rare ou nature, confort et serenite se rencontrent a seulement 8 minutes du centre-ville.</p>
+        <a href="#resort-equip" class="btn-outline" style="margin-top:32px;">Decouvrir le Resort &#8594;</a>
+      </div>
+      <div class="location-map"><img src="media/0.png" alt="Carte situation AMV Marrakech" /></div>
+    </div>
+  </section>
+
+  <!-- EQUIPEMENTS Q&A -->
+  <section class="amv-section equip-qa-section" id="resort-equip" data-aos>
+    <div class="equip-qa-wrap">
+      <div class="equip-qa-header">
+        <span class="section-label">Equipements</span>
+        <h2 class="amv-section__heading">Qu'offre le resort&nbsp;AMV&nbsp;?</h2>
+      </div>
+      <div class="equip-qa">
+
+        <div class="equip-qa__item">
+          <button class="equip-qa__q" aria-expanded="false">
+            <span class="equip-qa__num">01</span>
+            <span class="equip-qa__label">Quels espaces de bien-être sont disponibles&nbsp;?</span>
+            <span class="equip-qa__toggle"><span></span><span></span></span>
+          </button>
+          <div class="equip-qa__a" aria-hidden="true">
+            <p>Spa & Hammam traditionnel, piscines privatives et communes, espaces de relaxation intégrés au cœur de la
+              coulée verte paysagée — pour se ressourcer sans quitter la résidence.</p>
+          </div>
+        </div>
+
+        <div class="equip-qa__item">
+          <button class="equip-qa__q" aria-expanded="false">
+            <span class="equip-qa__num">02</span>
+            <span class="equip-qa__label">Quelles infrastructures sportives propose AMV&nbsp;?</span>
+            <span class="equip-qa__toggle"><span></span><span></span></span>
+          </button>
+          <div class="equip-qa__a" aria-hidden="true">
+            <p>Courts de padel & tennis, terrains de football homologués, salles de sport entièrement équipées et 10 km
+              de pistes cyclables dédiées — tout pour rester actif au quotidien.</p>
+          </div>
+        </div>
+
+        <div class="equip-qa__item">
+          <button class="equip-qa__q" aria-expanded="false">
+            <span class="equip-qa__num">03</span>
+            <span class="equip-qa__label">Comment la nature est-elle intégrée au projet&nbsp;?</span>
+            <span class="equip-qa__toggle"><span></span><span></span></span>
+          </button>
+          <div class="equip-qa__a" aria-hidden="true">
+            <p>Une coulée verte traverse l'ensemble du resort, reliant les résidences. Chaque villa bénéficie de jardins
+              privatifs, d'une esplanade centrale paysagée et d'une ferme pédagogique partagée.</p>
+          </div>
+        </div>
+
+        <div class="equip-qa__item">
+          <button class="equip-qa__q" aria-expanded="false">
+            <span class="equip-qa__num">04</span>
+            <span class="equip-qa__label">Quels services et niveaux de sécurité sont assurés&nbsp;?</span>
+            <span class="equip-qa__toggle"><span></span><span></span></span>
+          </button>
+          <div class="equip-qa__a" aria-hidden="true">
+            <p>Conciergerie disponible 24h/24 · 7j/7, résidences entièrement fermées et sécurisées, gardiennage
+              permanent et contrôle d'accès — pour une tranquillité absolue.</p>
+          </div>
+        </div>
+
+        <div class="equip-qa__item">
+          <button class="equip-qa__q" aria-expanded="false">
+            <span class="equip-qa__num">05</span>
+            <span class="equip-qa__label">AMV est-il adapté aux familles avec enfants&nbsp;?</span>
+            <span class="equip-qa__toggle"><span></span><span></span></span>
+          </button>
+          <div class="equip-qa__a" aria-hidden="true">
+            <p>Absolument. La ferme pédagogique, les pistes cyclables sécurisées, l'esplanade centrale et les espaces
+              verts en font un cadre idéal pour grandir — à 8 minutes du centre de Marrakech.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 TYPOLOGIES -->
+  <section class="amv-section amv-section--alt" data-aos>
+    <div class="amv-section__inner" style="text-align:center;">
+      <span class="section-label">Nos Villas</span>
+      <h2 class="amv-section__heading">5 Typologies Premium</h2>
+      <hr style="width:48px;border:none;border-top:3px solid #5f7e5d;margin:20px auto 20px;" />
+      <p class="amv-section__sub" style="max-width:680px;margin:0 auto;">Des villas innovantes, conscientes aux details
+        et parfaitement equipees pour offrir aux residents une vie saine et de qualite.</p>
+      <div class="villa-grid">
+        <a href="projets/villa-type-a.html" class="villa-card">
+          <div class="villa-card__img-wrap"><img src="media/villa-a-hero.jpg" alt="Villa A"
+              class="villa-card__img" /><span class="villa-card__badge">Prestige</span></div>
+          <div class="villa-card__body">
+            <h3 class="villa-card__name">Villa Type A/A'</h3>
+            <p class="villa-card__sub">Le summum du luxe moderne</p>
+            <div class="villa-card__stats">
+              <div class="villa-stat"><span class="villa-stat__num">4</span><span
+                  class="villa-stat__label">Suites</span></div>
+              <div class="villa-stat"><span class="villa-stat__num">323m2</span><span
+                  class="villa-stat__label">Surface</span></div>
+              <div class="villa-stat"><span class="villa-stat__num">339m2</span><span
+                  class="villa-stat__label">Terrain</span></div>
+            </div>
+          </div><span class="villa-card__cta">Voir la Villa &#8594;</span>
+        </a>
+        <a href="projets/villa-type-b.html" class="villa-card">
+          <div class="villa-card__img-wrap"><img src="media/villa-b-hero.jpg" alt="Villa B"
+              class="villa-card__img" /><span class="villa-card__badge">Confort</span></div>
+          <div class="villa-card__body">
+            <h3 class="villa-card__name">Villa Type B/B'</h3>
+            <p class="villa-card__sub">L elegance au quotidien</p>
+            <div class="villa-card__stats">
+              <div class="villa-stat"><span class="villa-stat__num">3</span><span
+                  class="villa-stat__label">Suites</span></div>
+              <div class="villa-stat"><span class="villa-stat__num">260m2</span><span
+                  class="villa-stat__label">Surface</span></div>
+              <div class="villa-stat"><span class="villa-stat__num">280m2</span><span
+                  class="villa-stat__label">Terrain</span></div>
+            </div>
+          </div><span class="villa-card__cta">Voir la Villa &#8594;</span>
+        </a>
+        <a href="projets/villa-type-c.html" class="villa-card">
+          <div class="villa-card__img-wrap"><img src="media/villa-c-hero.jpg" alt="Villa C"
+              class="villa-card__img" /><span class="villa-card__badge">Intimite</span></div>
+          <div class="villa-card__body">
+            <h3 class="villa-card__name">Villa Type C/C'</h3>
+            <p class="villa-card__sub">L exclusivite privilegiee</p>
+            <div class="villa-card__stats">
+              <div class="villa-stat"><span class="villa-stat__num">4</span><span
+                  class="villa-stat__label">Suites</span></div>
+              <div class="villa-stat"><span class="villa-stat__num">218m2</span><span
+                  class="villa-stat__label">Surface</span></div>
+              <div class="villa-stat"><span class="villa-stat__num">486m2</span><span
+                  class="villa-stat__label">Terrain</span></div>
+            </div>
+          </div><span class="villa-card__cta">Voir la Villa &#8594;</span>
+        </a>
+      </div>
+      <a href="projets.html" class="btn-outline" style="margin-top:40px;">Voir toutes les villas &#8594;</a>
+    </div>
+  </section>
+
+  <!-- AMENITIES BANNER -->
+  <section class="amv-fullbg">
+    <img src="media/5-768x433.jpg" alt="Resort AMV" class="amv-fullbg__img" />
+    <div class="amv-fullbg__content">
+      <span class="amv-fullbg__label">Residences fermees & securisees</span>
+      <h2 class="amv-fullbg__heading">Tous les equipements AMV dans un cadre encore plus exclusif</h2>
+      <p class="amv-fullbg__text">Piscines · Padel & Tennis · Spa & Hammam · 10 km de pistes cyclables · Conciergerie
+        24h/24 · Et bien plus encore.</p>
+      <a href="#resort-equip" class="btn-green">Voir les equipements &#8594;</a>
+    </div>
+  </section>
+
+  <!-- VIDEO -->
+  <section class="amv-section" style="text-align:center;" data-aos>
+    <div class="amv-section__inner">
+      <span class="section-label">Presentation video</span>
+      <h2 class="amv-section__heading">Decouvrez Atlas Mountain View</h2>
+      <hr style="width:48px;border:none;border-top:3px solid #5f7e5d;margin:20px auto 16px;" />
+      <p class="amv-section__sub" style="max-width:600px;margin:0 auto;">Une visite immersive de votre future residence
+        — architecture, paysages et art de vivre.</p>
+      <div class="amv-video-wrap"><video src="" controls preload="metadata" poster="media/villa-b-hero.jpg"></video>
+      </div>
+    </div>
+  </section>
+
+  <!-- SITUATION -->
+  <section class="amv-section amv-section--alt" data-aos>
+    <div class="amv-section__inner amv-two-col">
+      <div>
+        <span class="section-label">Localisation</span>
+        <h2 class="amv-section__heading">Situation Privilegiee</h2>
+        <hr style="width:48px;border:none;border-top:3px solid #5f7e5d;margin:20px 0 24px;" />
+        <p class="amv-section__sub">A environ 8 minutes du boulevard Mohammed VI vers la route de l Ourika — une
+          position strategique alliant proximite du centre-ville, accessibilite et cadre naturel exceptionnel.</p>
+        <ul class="amv-checklist" style="margin-top:24px;">
+          <li><strong>8 min du boulevard Mohammed VI</strong></li>
+          <li><strong>12 min de l aeroport Marrakech Menara</strong></li>
+          <li><strong>Proche Morocco Mall, Almazar, Kenzi Agdal</strong></li>
+          <li><strong>Acces direct Route de l Ourika et Atlas</strong></li>
+        </ul>
+        <div style="display:flex;gap:12px;margin-top:32px;">
+          <a href="https://maps.google.com" target="_blank" class="btn-green">&#128205; Itineraire</a>
+          <a href="tel:+212770000246" class="btn-outline">&#128222; Nous appeler</a>
         </div>
       </div>
+      <div class="location-map"><img src="media/0.png" alt="Carte AMV" /></div>
+    </div>
+  </section>
 
-      <div class="equip-qa__item">
-        <button class="equip-qa__q" aria-expanded="false">
-          <span class="equip-qa__num">02</span>
-          <span class="equip-qa__label">Quelles infrastructures sportives propose AMV&nbsp;?</span>
-          <span class="equip-qa__toggle"><span></span><span></span></span>
-        </button>
-        <div class="equip-qa__a" aria-hidden="true">
-          <p>Courts de padel & tennis, terrains de football homologués, salles de sport entièrement équipées et 10 km de pistes cyclables dédiées — tout pour rester actif au quotidien.</p>
-        </div>
-      </div>
-
-      <div class="equip-qa__item">
-        <button class="equip-qa__q" aria-expanded="false">
-          <span class="equip-qa__num">03</span>
-          <span class="equip-qa__label">Comment la nature est-elle intégrée au projet&nbsp;?</span>
-          <span class="equip-qa__toggle"><span></span><span></span></span>
-        </button>
-        <div class="equip-qa__a" aria-hidden="true">
-          <p>Une coulée verte traverse l'ensemble du resort, reliant les résidences. Chaque villa bénéficie de jardins privatifs, d'une esplanade centrale paysagée et d'une ferme pédagogique partagée.</p>
-        </div>
-      </div>
-
-      <div class="equip-qa__item">
-        <button class="equip-qa__q" aria-expanded="false">
-          <span class="equip-qa__num">04</span>
-          <span class="equip-qa__label">Quels services et niveaux de sécurité sont assurés&nbsp;?</span>
-          <span class="equip-qa__toggle"><span></span><span></span></span>
-        </button>
-        <div class="equip-qa__a" aria-hidden="true">
-          <p>Conciergerie disponible 24h/24 · 7j/7, résidences entièrement fermées et sécurisées, gardiennage permanent et contrôle d'accès — pour une tranquillité absolue.</p>
-        </div>
-      </div>
-
-      <div class="equip-qa__item">
-        <button class="equip-qa__q" aria-expanded="false">
-          <span class="equip-qa__num">05</span>
-          <span class="equip-qa__label">AMV est-il adapté aux familles avec enfants&nbsp;?</span>
-          <span class="equip-qa__toggle"><span></span><span></span></span>
-        </button>
-        <div class="equip-qa__a" aria-hidden="true">
-          <p>Absolument. La ferme pédagogique, les pistes cyclables sécurisées, l'esplanade centrale et les espaces verts en font un cadre idéal pour grandir — à 8 minutes du centre de Marrakech.</p>
-        </div>
-      </div>
-
+  <!-- BROCHURE BAND -->
+  <div class="brochure-band" id="brochure">
+    <div class="brochure-band__text">
+      <h3 class="brochure-band__heading">Telechargez la Brochure Complete AMV</h3>
+      <p class="brochure-band__sub">Plans detailles · Disponibilites · Typologies · Calcul de contenance</p>
+    </div>
+    <div class="brochure-band__btns">
+      <a href="https://wa.me/212770000246?text=Bonjour%2C%20je%20souhaite%20recevoir%20la%20brochure%20AMV"
+        class="btn-green" target="_blank">Recevoir sur WhatsApp</a>
     </div>
   </div>
-</section>
 
-<!-- 5 TYPOLOGIES -->
-<section class="amv-section amv-section--alt" data-aos>
-  <div class="amv-section__inner" style="text-align:center;">
-    <span class="section-label">Nos Villas</span>
-    <h2 class="amv-section__heading">5 Typologies Premium</h2>
-    <hr style="width:48px;border:none;border-top:3px solid #5f7e5d;margin:20px auto 20px;"/>
-    <p class="amv-section__sub" style="max-width:680px;margin:0 auto;">Des villas innovantes, conscientes aux details et parfaitement equipees pour offrir aux residents une vie saine et de qualite.</p>
-    <div class="villa-grid">
-      <a href="projets/villa-type-a.html" class="villa-card"><div class="villa-card__img-wrap"><img src="media/villa-a-hero.jpg" alt="Villa A" class="villa-card__img"/><span class="villa-card__badge">Prestige</span></div><div class="villa-card__body"><h3 class="villa-card__name">Villa Type A/A'</h3><p class="villa-card__sub">Le summum du luxe moderne</p><div class="villa-card__stats"><div class="villa-stat"><span class="villa-stat__num">4</span><span class="villa-stat__label">Suites</span></div><div class="villa-stat"><span class="villa-stat__num">323m2</span><span class="villa-stat__label">Surface</span></div><div class="villa-stat"><span class="villa-stat__num">339m2</span><span class="villa-stat__label">Terrain</span></div></div></div><span class="villa-card__cta">Voir la Villa &#8594;</span></a>
-      <a href="projets/villa-type-b.html" class="villa-card"><div class="villa-card__img-wrap"><img src="media/villa-b-hero.jpg" alt="Villa B" class="villa-card__img"/><span class="villa-card__badge">Confort</span></div><div class="villa-card__body"><h3 class="villa-card__name">Villa Type B/B'</h3><p class="villa-card__sub">L elegance au quotidien</p><div class="villa-card__stats"><div class="villa-stat"><span class="villa-stat__num">3</span><span class="villa-stat__label">Suites</span></div><div class="villa-stat"><span class="villa-stat__num">260m2</span><span class="villa-stat__label">Surface</span></div><div class="villa-stat"><span class="villa-stat__num">280m2</span><span class="villa-stat__label">Terrain</span></div></div></div><span class="villa-card__cta">Voir la Villa &#8594;</span></a>
-      <a href="projets/villa-type-c.html" class="villa-card"><div class="villa-card__img-wrap"><img src="media/villa-c-hero.jpg" alt="Villa C" class="villa-card__img"/><span class="villa-card__badge">Intimite</span></div><div class="villa-card__body"><h3 class="villa-card__name">Villa Type C/C'</h3><p class="villa-card__sub">L exclusivite privilegiee</p><div class="villa-card__stats"><div class="villa-stat"><span class="villa-stat__num">4</span><span class="villa-stat__label">Suites</span></div><div class="villa-stat"><span class="villa-stat__num">218m2</span><span class="villa-stat__label">Surface</span></div><div class="villa-stat"><span class="villa-stat__num">486m2</span><span class="villa-stat__label">Terrain</span></div></div></div><span class="villa-card__cta">Voir la Villa &#8594;</span></a>
+  <!-- CONTACT -->
+  <section id="contact" class="contact-grid">
+    <div class="contact-grid__left">
+      <h2 style="font-family:var(--font-cond);font-size:2rem;font-weight:900;color:#fff;">Demandez votre Brochure Privee
+      </h2>
+      <p style="font-size:0.88rem;color:rgba(255,255,255,0.65);line-height:1.7;">Un conseiller vous rappelle sous 5
+        minutes pour vous presenter les disponibilites et organiser une visite privee.</p>
+      <div class="contact-info-item">
+        <div class="contact-info-item__icon">&#128222;</div>
+        <div><span class="contact-info-item__label">Bureau de vente</span><a href="tel:+212770000246"
+            class="contact-info-item__value">+212 770 000 246</a></div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-info-item__icon">&#128172;</div>
+        <div><span class="contact-info-item__label">WhatsApp</span><a href="https://wa.me/212770000246"
+            class="contact-info-item__value" target="_blank">Reponse en moins de 5 min</a></div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-info-item__icon">&#9993;</div>
+        <div><span class="contact-info-item__label">Email</span><a href="mailto:contact@atlasmountainview.com"
+            class="contact-info-item__value">contact@atlasmountainview.com</a></div>
+      </div>
+      <p style="font-size:0.72rem;color:rgba(255,255,255,0.35);margin-top:8px;">Visites privees sur rendez-vous</p>
     </div>
-    <a href="projets.html" class="btn-outline" style="margin-top:40px;">Voir toutes les villas &#8594;</a>
-  </div>
-</section>
+    <div class="contact-grid__right">
+      <h3 style="font-family:var(--font-cond);font-size:1.4rem;font-weight:700;margin-bottom:24px;">Etre rappele</h3>
+      <form class="contact-form"
+        onsubmit="event.preventDefault();alert('Demande envoyee! Un conseiller vous contacte dans les 5 minutes.')">
+        <div class="form-row">
+          <div class="form-group"><label>Nom</label><input type="text" required placeholder="Votre nom" /></div>
+          <div class="form-group"><label>Prenom</label><input type="text" required placeholder="Votre prenom" /></div>
+        </div>
+        <div class="form-group"><label>Telephone</label><input type="tel" required placeholder="+212 6XX XXX XXX" />
+        </div>
+        <div class="form-group"><label>Email</label><input type="email" placeholder="votre@email.com" /></div>
+        <div class="form-group"><label>Message</label><textarea
+            placeholder="Je souhaite recevoir la brochure et organiser une visite privee..."></textarea></div>
+        <button type="submit" class="btn-green" style="width:100%;justify-content:center;">Envoyer ma demande
+          &#8594;</button>
+      </form>
+    </div>
+  </section>
 
-<!-- AMENITIES BANNER -->
-<section class="amv-fullbg">
-  <img src="media/5-768x433.jpg" alt="Resort AMV" class="amv-fullbg__img"/>
-  <div class="amv-fullbg__content">
-    <span class="amv-fullbg__label">Residences fermees & securisees</span>
-    <h2 class="amv-fullbg__heading">Tous les equipements AMV dans un cadre encore plus exclusif</h2>
-    <p class="amv-fullbg__text">Piscines · Padel & Tennis · Spa & Hammam · 10 km de pistes cyclables · Conciergerie 24h/24 · Et bien plus encore.</p>
-    <a href="#resort-equip" class="btn-green">Voir les equipements &#8594;</a>
-  </div>
-</section>
-
-<!-- VIDEO -->
-<section class="amv-section" style="text-align:center;" data-aos>
-  <div class="amv-section__inner">
-    <span class="section-label">Presentation video</span>
-    <h2 class="amv-section__heading">Decouvrez Atlas Mountain View</h2>
-    <hr style="width:48px;border:none;border-top:3px solid #5f7e5d;margin:20px auto 16px;"/>
-    <p class="amv-section__sub" style="max-width:600px;margin:0 auto;">Une visite immersive de votre future residence — architecture, paysages et art de vivre.</p>
-    <div class="amv-video-wrap"><video src="media/IMG_6844.MP4" controls preload="metadata" poster="media/villa-b-hero.jpg"></video></div>
-  </div>
-</section>
-
-<!-- SITUATION -->
-<section class="amv-section amv-section--alt" data-aos>
-  <div class="amv-section__inner amv-two-col">
-    <div>
-      <span class="section-label">Localisation</span>
-      <h2 class="amv-section__heading">Situation Privilegiee</h2>
-      <hr style="width:48px;border:none;border-top:3px solid #5f7e5d;margin:20px 0 24px;"/>
-      <p class="amv-section__sub">A environ 8 minutes du boulevard Mohammed VI vers la route de l Ourika — une position strategique alliant proximite du centre-ville, accessibilite et cadre naturel exceptionnel.</p>
-      <ul class="amv-checklist" style="margin-top:24px;">
-        <li><strong>8 min du boulevard Mohammed VI</strong></li>
-        <li><strong>12 min de l aeroport Marrakech Menara</strong></li>
-        <li><strong>Proche Morocco Mall, Almazar, Kenzi Agdal</strong></li>
-        <li><strong>Acces direct Route de l Ourika et Atlas</strong></li>
-      </ul>
-      <div style="display:flex;gap:12px;margin-top:32px;">
-        <a href="https://maps.google.com" target="_blank" class="btn-green">&#128205; Itineraire</a>
-        <a href="tel:+212770000246" class="btn-outline">&#128222; Nous appeler</a>
+  <!-- FOOTER -->
+  <footer class="footer-new">
+    <div class="footer-new__top">
+      <div><img src="media/logoAMV.webp" alt="AMV" class="footer-col__brand-logo" />
+        <p class="footer-col__desc">La residence premium au coeur de l univers exclusif d ATLAS MOUNTAIN VIEW a
+          Marrakech.</p>
+      </div>
+      <div>
+        <h4 class="footer-col__title">Les Villas</h4>
+        <div class="footer-col__links"><a href="projets/villa-type-a.html" class="footer-col__link">Villa Type
+            A/A'</a><a href="projets/villa-type-b.html" class="footer-col__link">Villa Type B/B'</a><a
+            href="projets/villa-type-c.html" class="footer-col__link">Villa Type C/C'</a><a
+            href="projets/villa-type-d.html" class="footer-col__link">Villa Type D/D'</a><a
+            href="projets/villa-type-e.html" class="footer-col__link">Villa Type E/E'</a></div>
+      </div>
+      <div>
+        <h4 class="footer-col__title">Contact</h4>
+        <div class="footer-col__links"><a href="tel:+212770000246" class="footer-col__link">+212 770 000 246</a><a
+            href="https://wa.me/212770000246" class="footer-col__link">WhatsApp</a><a
+            href="mailto:contact@atlasmountainview.com" class="footer-col__link">Email</a></div>
+      </div>
+      <div>
+        <h4 class="footer-col__title">Promoteur</h4>
+        <p class="footer-col__desc">AssafaaBayt est un promoteur immobilier marocain specialise dans les projets
+          residentiels premium a Marrakech.</p>
       </div>
     </div>
-    <div class="location-map"><img src="media/0.png" alt="Carte AMV"/></div>
-  </div>
-</section>
+    <div class="footer-new__bottom">
+      <span class="footer-new__copy">&copy; 2025 Atlas Mountain View — AssafaaBayt. Tous droits reserves.</span>
+      <div class="footer-new__socials"><a href="https://wa.me/212770000246" class="footer-social"
+          target="_blank">&#128172;</a><a href="tel:+212770000246" class="footer-social">&#128222;</a></div>
+    </div>
+  </footer>
 
-<!-- BROCHURE BAND -->
-<div class="brochure-band" id="brochure">
-  <div class="brochure-band__text">
-    <h3 class="brochure-band__heading">Telechargez la Brochure Complete AMV</h3>
-    <p class="brochure-band__sub">Plans detailles · Disponibilites · Typologies · Calcul de contenance</p>
-  </div>
-  <div class="brochure-band__btns">
-    <a href="https://wa.me/212770000246?text=Bonjour%2C%20je%20souhaite%20recevoir%20la%20brochure%20AMV" class="btn-green" target="_blank">Recevoir sur WhatsApp</a>
-  </div>
-</div>
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/212770000246" class="wa-float" target="_blank" title="WhatsApp">&#128172;</a>
 
-<!-- CONTACT -->
-<section id="contact" class="contact-grid">
-  <div class="contact-grid__left">
-    <h2 style="font-family:var(--font-cond);font-size:2rem;font-weight:900;color:#fff;">Demandez votre Brochure Privee</h2>
-    <p style="font-size:0.88rem;color:rgba(255,255,255,0.65);line-height:1.7;">Un conseiller vous rappelle sous 5 minutes pour vous presenter les disponibilites et organiser une visite privee.</p>
-    <div class="contact-info-item"><div class="contact-info-item__icon">&#128222;</div><div><span class="contact-info-item__label">Bureau de vente</span><a href="tel:+212770000246" class="contact-info-item__value">+212 770 000 246</a></div></div>
-    <div class="contact-info-item"><div class="contact-info-item__icon">&#128172;</div><div><span class="contact-info-item__label">WhatsApp</span><a href="https://wa.me/212770000246" class="contact-info-item__value" target="_blank">Reponse en moins de 5 min</a></div></div>
-    <div class="contact-info-item"><div class="contact-info-item__icon">&#9993;</div><div><span class="contact-info-item__label">Email</span><a href="mailto:contact@atlasmountainview.com" class="contact-info-item__value">contact@atlasmountainview.com</a></div></div>
-    <p style="font-size:0.72rem;color:rgba(255,255,255,0.35);margin-top:8px;">Visites privees sur rendez-vous</p>
-  </div>
-  <div class="contact-grid__right">
-    <h3 style="font-family:var(--font-cond);font-size:1.4rem;font-weight:700;margin-bottom:24px;">Etre rappele</h3>
-    <form class="contact-form" onsubmit="event.preventDefault();alert('Demande envoyee! Un conseiller vous contacte dans les 5 minutes.')">
-      <div class="form-row"><div class="form-group"><label>Nom</label><input type="text" required placeholder="Votre nom"/></div><div class="form-group"><label>Prenom</label><input type="text" required placeholder="Votre prenom"/></div></div>
-      <div class="form-group"><label>Telephone</label><input type="tel" required placeholder="+212 6XX XXX XXX"/></div>
-      <div class="form-group"><label>Email</label><input type="email" placeholder="votre@email.com"/></div>
-      <div class="form-group"><label>Message</label><textarea placeholder="Je souhaite recevoir la brochure et organiser une visite privee..."></textarea></div>
-      <button type="submit" class="btn-green" style="width:100%;justify-content:center;">Envoyer ma demande &#8594;</button>
-    </form>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer class="footer-new">
-  <div class="footer-new__top">
-    <div><img src="media/logoAMV.webp" alt="AMV" class="footer-col__brand-logo"/><p class="footer-col__desc">La residence premium au coeur de l univers exclusif d ATLAS MOUNTAIN VIEW a Marrakech.</p></div>
-    <div><h4 class="footer-col__title">Les Villas</h4><div class="footer-col__links"><a href="projets/villa-type-a.html" class="footer-col__link">Villa Type A/A'</a><a href="projets/villa-type-b.html" class="footer-col__link">Villa Type B/B'</a><a href="projets/villa-type-c.html" class="footer-col__link">Villa Type C/C'</a><a href="projets/villa-type-d.html" class="footer-col__link">Villa Type D/D'</a><a href="projets/villa-type-e.html" class="footer-col__link">Villa Type E/E'</a></div></div>
-    <div><h4 class="footer-col__title">Contact</h4><div class="footer-col__links"><a href="tel:+212770000246" class="footer-col__link">+212 770 000 246</a><a href="https://wa.me/212770000246" class="footer-col__link">WhatsApp</a><a href="mailto:contact@atlasmountainview.com" class="footer-col__link">Email</a></div></div>
-    <div><h4 class="footer-col__title">Promoteur</h4><p class="footer-col__desc">AssafaaBayt est un promoteur immobilier marocain specialise dans les projets residentiels premium a Marrakech.</p></div>
-  </div>
-  <div class="footer-new__bottom">
-    <span class="footer-new__copy">&copy; 2025 Atlas Mountain View — AssafaaBayt. Tous droits reserves.</span>
-    <div class="footer-new__socials"><a href="https://wa.me/212770000246" class="footer-social" target="_blank">&#128172;</a><a href="tel:+212770000246" class="footer-social">&#128222;</a></div>
-  </div>
-</footer>
-
-<!-- WhatsApp Float -->
-<a href="https://wa.me/212770000246" class="wa-float" target="_blank" title="WhatsApp">&#128172;</a>
-
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
+
 </html>
