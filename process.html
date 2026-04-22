@@ -1,0 +1,554 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MERSI — Process</title>
+  <meta name="description" content="Notre process en 7 étapes — de la rencontre à la livraison. MERSI Architecture, Paris." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* ══════════════════════════════════════════════════
+       PROCESS PAGE
+    ══════════════════════════════════════════════════ */
+
+    /* ── Hero introductory screen ─────────────────── */
+    .proc-hero {
+      min-height: 100svh;
+      padding-top: var(--nav-h);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Ghost MER/SI in corners */
+    .proc-corner {
+      position: absolute;
+      font-family: var(--font-cond);
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      color: var(--black);
+      opacity: 0.18;
+    }
+
+    .proc-corner--tl { top: calc(var(--nav-h) + 20px); left: 24px; }
+    .proc-corner--tr { top: calc(var(--nav-h) + 20px); right: 24px; }
+    .proc-corner--bl { bottom: 20px; left: 24px; }
+    .proc-corner--br { bottom: 20px; right: 24px; }
+
+    /* Centered label */
+    .proc-hero__label {
+      font-family: var(--font-body);
+      font-size: 0.65rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--black);
+      opacity: 0.4;
+      margin-bottom: 48px;
+    }
+
+    /* Framed polaroid photo */
+    .proc-hero__frame {
+      border: 10px solid rgba(26,26,24,0.12);
+      width: min(200px, 45vw);
+      aspect-ratio: 3/4;
+      overflow: hidden;
+      margin-bottom: 56px;
+    }
+
+    .proc-hero__frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Giant "PROCESS" title */
+    .proc-hero__title {
+      font-family: var(--font-cond);
+      font-size: clamp(5rem, 15vw, 12rem);
+      font-weight: 900;
+      line-height: 0.9;
+      color: var(--black);
+      letter-spacing: -0.02em;
+      text-align: center;
+      opacity: 0;
+      transform: translateY(24px);
+      animation: fadeUp 0.9s var(--ease-out) 0.2s forwards;
+    }
+
+    /* Tagline below title */
+    .proc-hero__sub {
+      font-family: var(--font-body);
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--black);
+      opacity: 0.4;
+      text-align: center;
+      margin-top: 24px;
+      line-height: 1.8;
+    }
+
+    /* ── LE SOCLE COMMUN full-bleed section ───────── */
+    .proc-socle {
+      position: relative;
+      height: 100svh;
+      overflow: hidden;
+    }
+
+    .proc-socle__img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.82);
+    }
+
+    .proc-socle__overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      padding: 32px 32px;
+      pointer-events: none;
+    }
+
+    .proc-socle__word {
+      font-family: var(--font-cond);
+      font-size: clamp(2.5rem, 8vw, 6rem);
+      font-weight: 900;
+      color: var(--white);
+      line-height: 0.9;
+      letter-spacing: -0.01em;
+    }
+
+    .proc-socle__center {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .proc-socle__tag {
+      font-family: var(--font-body);
+      font-size: 0.65rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.5);
+    }
+
+    .proc-socle__text {
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      color: var(--white);
+      text-align: center;
+      max-width: 480px;
+      line-height: 1.7;
+      opacity: 0.85;
+      padding: 0 24px;
+    }
+
+    /* Corner words in the four corners */
+    .proc-socle__tl { position: absolute; top: 20px; left: 24px; }
+    .proc-socle__tr { position: absolute; top: 20px; right: 24px; }
+    .proc-socle__bl { position: absolute; bottom: 20px; left: 24px; }
+    .proc-socle__br { position: absolute; bottom: 20px; right: 24px; }
+
+    /* ── Phase step: split 50/50 ──────────────────── */
+    .proc-step {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 100svh;
+    }
+
+    /* Alternate: odd = image left, even = image right */
+    .proc-step--rev .proc-step__photo { order: 2; }
+    .proc-step--rev .proc-step__content { order: 1; }
+
+    .proc-step__photo {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .proc-step__photo img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 8s linear;
+    }
+
+    .proc-step__content {
+      display: flex;
+      flex-direction: column;
+      padding: 56px 56px 48px;
+      position: relative;
+    }
+
+    /* Number + title row at very top */
+    .proc-step__header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 0;
+    }
+
+    .proc-step__name {
+      font-family: var(--font-body);
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--black);
+      letter-spacing: 0.02em;
+    }
+
+    .proc-step__num {
+      font-family: var(--font-cond);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--black);
+      opacity: 0.35;
+      letter-spacing: 0.06em;
+    }
+
+    /* Centered framed thumbnail inside content panel */
+    .proc-step__frame-wrap {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    /* NOTRE / PROCESS labels on either side of the frame */
+    .proc-step__frame-label {
+      font-family: var(--font-cond);
+      font-size: 0.6rem;
+      letter-spacing: 0.22em;
+      color: var(--black);
+      opacity: 0.3;
+      text-transform: uppercase;
+    }
+
+    .proc-step__frame {
+      border: 8px solid rgba(26,26,24,0.14);
+      width: min(180px, 40%);
+      aspect-ratio: 3/4;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .proc-step__frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .proc-step__frame-inner {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    /* Description text at bottom of content panel */
+    .proc-step__desc {
+      font-family: var(--font-body);
+      font-size: 0.82rem;
+      font-weight: 300;
+      color: var(--black);
+      line-height: 1.75;
+      text-align: center;
+      opacity: 0.7;
+      max-width: 400px;
+      align-self: center;
+    }
+
+    /* ── Responsive ───────────────────────────────── */
+    @media (max-width: 900px) {
+      .proc-step {
+        grid-template-columns: 1fr;
+        min-height: auto;
+      }
+
+      .proc-step--rev .proc-step__photo { order: 1; }
+      .proc-step--rev .proc-step__content { order: 2; }
+
+      .proc-step__photo {
+        height: 60vw;
+        min-height: 260px;
+      }
+
+      .proc-step__content {
+        padding: 40px 24px 48px;
+        min-height: 380px;
+      }
+
+      .proc-socle { height: auto; min-height: 80vw; }
+      .proc-hero__title { font-size: clamp(4rem, 18vw, 8rem); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PAGE CURTAIN -->
+  <div class="page-curtain" id="page-curtain" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav-wrap" id="nav-wrap"><nav class="nav">
+  <a href="/index.html" class="nav-logo"><img src="/media/logoAMV.webp" alt="AMV" style="height:56px;width:auto;object-fit:contain;filter:brightness(0) invert(1);"/></a>
+  <ul class="nav-links">
+    <li><a href="/index.html" class="nav-link">ACCUEIL</a></li>
+    <li><a href="/index.html#resort" class="nav-link">LE RESORT</a></li>
+    <li><a href="/projets.html" class="nav-link">LES VILLAS</a></li>
+    <li><a href="/contact.html" class="nav-link">CONTACT</a></li>
+    <li class="nav-sep">&#8212;</li>
+    <li><a href="tel:+212770000246" class="nav-link">+212 770 000 246</a></li>
+    <li><a href="/index.html#contact" class="nav-link nav-cta">ETRE RAPPELE</a></li>
+  </ul>
+  <button class="nav-burger" id="nav-burger" aria-label="Menu"><span></span><span></span></button>
+</nav></header>
+<div class="mob-overlay" id="mob-overlay" aria-hidden="true">
+  <button class="mob-close" id="mob-close" aria-label="Fermer">&#10005;</button>
+  <ul class="mob-links">
+    <li><a href="/index.html" class="mob-link">Accueil</a></li>
+    <li><a href="/index.html#resort" class="mob-link">Le Resort</a></li>
+    <li><a href="/projets.html" class="mob-link">Les Villas</a></li>
+    <li><a href="/index.html#contact" class="mob-link">Contact</a></li>
+    <li><a href="tel:+212770000246" class="mob-link">+212 770 000 246</a></li>
+  </ul>
+</div>
+  </section>
+
+  <!-- ══════════ 7 ÉTAPES ══════════ -->
+
+  <!-- ÉTAPE 01 — Cadrage & intention -->
+  <section class="proc-step" data-aos aria-labelledby="step-01">
+    <div class="proc-step__photo">
+      <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=900&q=80&fit=crop"
+           alt="Étape 01 — Cadrage & intention" />
+    </div>
+    <div class="proc-step__content">
+      <div class="proc-step__header">
+        <h2 class="proc-step__name" id="step-01">Cadrage &amp; intention</h2>
+        <span class="proc-step__num">01</span>
+      </div>
+      <div class="proc-step__frame-wrap">
+        <div class="proc-step__frame-inner">
+          <span class="proc-step__frame-label">NOTRE</span>
+          <div class="proc-step__frame">
+            <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=400&q=80&fit=crop"
+                 alt="Cadrage détail" />
+          </div>
+          <span class="proc-step__frame-label">PROCESS</span>
+        </div>
+      </div>
+      <p class="proc-step__desc">
+        Nous traduisons le brief en intentions architecturales claires :
+        volumes, lignes, atmosphère. Un concept lisible, pensé pour durer,
+        qui guide l'ensemble des choix à venir.
+      </p>
+    </div>
+  </section>
+
+  <!-- ÉTAPE 02 — Concept & direction -->
+  <section class="proc-step proc-step--rev" data-aos aria-labelledby="step-02">
+    <div class="proc-step__photo">
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900&q=80&fit=crop"
+           alt="Étape 02 — Concept & direction" />
+    </div>
+    <div class="proc-step__content">
+      <div class="proc-step__header">
+        <h2 class="proc-step__name" id="step-02">Concept &amp; direction</h2>
+        <span class="proc-step__num">02</span>
+      </div>
+      <div class="proc-step__frame-wrap">
+        <div class="proc-step__frame-inner">
+          <span class="proc-step__frame-label">NOTRE</span>
+          <div class="proc-step__frame">
+            <img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=400&q=80&fit=crop"
+                 alt="Concept détail" />
+          </div>
+          <span class="proc-step__frame-label">PROCESS</span>
+        </div>
+      </div>
+      <p class="proc-step__desc">
+        À partir du cadrage, nous développons une direction créative forte :
+        une planche de références, une palette chromatique, un vocabulaire
+        de formes qui donnera son identité au projet.
+      </p>
+    </div>
+  </section>
+
+  <!-- ÉTAPE 03 — Organisation des espaces -->
+  <section class="proc-step" data-aos aria-labelledby="step-03">
+    <div class="proc-step__photo">
+      <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=900&q=80&fit=crop"
+           alt="Étape 03 — Organisation des espaces" />
+    </div>
+    <div class="proc-step__content">
+      <div class="proc-step__header">
+        <h2 class="proc-step__name" id="step-03">Organisation des espaces</h2>
+        <span class="proc-step__num">03</span>
+      </div>
+      <div class="proc-step__frame-wrap">
+        <div class="proc-step__frame-inner">
+          <span class="proc-step__frame-label">NOTRE</span>
+          <div class="proc-step__frame">
+            <img src="https://images.unsplash.com/photo-1616137466211-f939a420be84?w=400&q=80&fit=crop"
+                 alt="Organisation détail" />
+          </div>
+          <span class="proc-step__frame-label">PROCESS</span>
+        </div>
+      </div>
+      <p class="proc-step__desc">
+        Plans, circulations, zonages : nous optimisons chaque mètre carré
+        pour que les espaces soient à la fois beaux et profondément fonctionnels.
+        Chaque pièce mérite d'être pensée dans ses usages réels.
+      </p>
+    </div>
+  </section>
+
+  <!-- ÉTAPE 04 — Matières & détails -->
+  <section class="proc-step proc-step--rev" data-aos aria-labelledby="step-04">
+    <div class="proc-step__photo">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&q=80&fit=crop"
+           alt="Étape 04 — Matières & détails" />
+    </div>
+    <div class="proc-step__content">
+      <div class="proc-step__header">
+        <h2 class="proc-step__name" id="step-04">Matières &amp; détails</h2>
+        <span class="proc-step__num">04</span>
+      </div>
+      <div class="proc-step__frame-wrap">
+        <div class="proc-step__frame-inner">
+          <span class="proc-step__frame-label">NOTRE</span>
+          <div class="proc-step__frame">
+            <img src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?w=400&q=80&fit=crop"
+                 alt="Matières détail" />
+          </div>
+          <span class="proc-step__frame-label">PROCESS</span>
+        </div>
+      </div>
+      <p class="proc-step__desc">
+        Sélection des matériaux, des textures, des teintes et de l'éclairage.
+        C'est ici que l'atmosphère prend corps — dans chaque choix de pierre,
+        de bois ou de tissu, le projet trouve sa profondeur sensorielle.
+      </p>
+    </div>
+  </section>
+
+  <!-- ÉTAPE 05 — Budget & consultation -->
+  <section class="proc-step" data-aos aria-labelledby="step-05">
+    <div class="proc-step__photo">
+      <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900&q=80&fit=crop"
+           alt="Étape 05 — Budget & consultation" />
+    </div>
+    <div class="proc-step__content">
+      <div class="proc-step__header">
+        <h2 class="proc-step__name" id="step-05">Budget &amp; consultation</h2>
+        <span class="proc-step__num">05</span>
+      </div>
+      <div class="proc-step__frame-wrap">
+        <div class="proc-step__frame-inner">
+          <span class="proc-step__frame-label">NOTRE</span>
+          <div class="proc-step__frame">
+            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&q=80&fit=crop"
+                 alt="Budget détail" />
+          </div>
+          <span class="proc-step__frame-label">PROCESS</span>
+        </div>
+      </div>
+      <p class="proc-step__desc">
+        Nous ancrons le projet dans la réalité budgétaire : chiffrage des travaux,
+        mise en concurrence des artisans, arbitrages assumés. La beauté ne doit
+        jamais être un luxe inaccessible.
+      </p>
+    </div>
+  </section>
+
+  <!-- ÉTAPE 06 — Cadre administratif -->
+  <section class="proc-step proc-step--rev" data-aos aria-labelledby="step-06">
+    <div class="proc-step__photo">
+      <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=900&q=80&fit=crop"
+           alt="Étape 06 — Cadre administratif" />
+    </div>
+    <div class="proc-step__content">
+      <div class="proc-step__header">
+        <h2 class="proc-step__name" id="step-06">Cadre administratif</h2>
+        <span class="proc-step__num">06</span>
+      </div>
+      <div class="proc-step__frame-wrap">
+        <div class="proc-step__frame-inner">
+          <span class="proc-step__frame-label">NOTRE</span>
+          <div class="proc-step__frame">
+            <img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=400&q=80&fit=crop"
+                 alt="Administratif détail" />
+          </div>
+          <span class="proc-step__frame-label">PROCESS</span>
+        </div>
+      </div>
+      <p class="proc-step__desc">
+        Permis de construire, déclarations de travaux, conformités réglementaires :
+        nous gérons la dimension administrative pour que vous puissiez vous concentrer
+        sur l'essentiel.
+      </p>
+    </div>
+  </section>
+
+  <!-- ÉTAPE 07 — Préparation & pilotage -->
+  <section class="proc-step" data-aos aria-labelledby="step-07">
+    <div class="proc-step__photo">
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900&q=80&fit=crop"
+           alt="Étape 07 — Préparation & pilotage" />
+    </div>
+    <div class="proc-step__content">
+      <div class="proc-step__header">
+        <h2 class="proc-step__name" id="step-07">Préparation &amp; pilotage</h2>
+        <span class="proc-step__num">07</span>
+      </div>
+      <div class="proc-step__frame-wrap">
+        <div class="proc-step__frame-inner">
+          <span class="proc-step__frame-label">NOTRE</span>
+          <div class="proc-step__frame">
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=400&q=80&fit=crop"
+                 alt="Pilotage détail" />
+          </div>
+          <span class="proc-step__frame-label">PROCESS</span>
+        </div>
+      </div>
+      <p class="proc-step__desc">
+        Coordination des artisans, suivi de chantier, levée des réserves :
+        nous assurons une maîtrise d'œuvre rigoureuse jusqu'à la livraison.
+        Le projet que vous avez rêvé devient votre quotidien.
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <a href="#" class="footer-link">news</a>
+        <a href="#" class="footer-link">Mentions légales</a>
+      </div>
+      <div class="footer-right">
+        <span class="footer-credit">Website by <em>FLOT NOIR</em></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find . -type f \\\\\\( -name \"*.html\" -o -name \"*.php\" \\\\\\) -exec ls -lh {} \\\\;)",
+      "Bash(awk '{print $5, $9}')",
+      "Bash(grep -E \"\\\\.\\(js|css|md\\)$\")",
+      "Bash(awk '{print $6, $7, $8, $9}')",
+      "WebFetch(domain:www.mersi-architecture.com)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "mcp__Claude_in_Chrome__navigate",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}

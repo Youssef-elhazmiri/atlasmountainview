@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atlas Mountain View — Contact</title>
+  <meta name="description" content="Contactez Atlas Mountain View — +212 770 000 246 · Route de l'Ourika, Marrakech." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    html, body { height: 100%; overflow: hidden; }
+
+    /* ── TWO-COLUMN SPLIT ───────────────────────────────────────────── */
+    .contact-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      height: 100svh;
+      padding-top: var(--nav-h);
+      box-sizing: border-box;
+    }
+
+    /* LEFT — full-bleed photo */
+    .contact-photo {
+      position: relative;
+      overflow: hidden;
+    }
+    .contact-photo img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 9s linear;
+    }
+    .contact-photo:hover img { transform: scale(1.04); }
+
+    /* Brochure card overlapping bottom-left of photo */
+    .contact-brochure {
+      position: absolute;
+      bottom: 48px;
+      left: 40px;
+      background: var(--cream, #faf8f4);
+      padding: 24px 28px 28px;
+      width: min(260px, 80%);
+      z-index: 2;
+    }
+    .contact-brochure__title {
+      font-family: var(--font-body);
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      color: var(--black);
+      margin-bottom: 20px;
+    }
+    .brochure-form { display: flex; flex-direction: column; }
+    .brochure-input-row {
+      display: flex;
+      align-items: center;
+      border-bottom: 1px solid rgba(26,26,24,0.3);
+      padding-bottom: 8px;
+      gap: 8px;
+    }
+    .brochure-input {
+      flex: 1;
+      border: none;
+      background: transparent;
+      font-family: var(--font-body);
+      font-size: 0.68rem;
+      color: var(--black);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      outline: none;
+      opacity: 0.5;
+    }
+    .brochure-input::placeholder { opacity: 1; }
+    .brochure-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--black);
+      font-size: 1rem;
+      padding: 0;
+      transition: transform 0.2s;
+    }
+    .brochure-btn:hover { transform: translate(3px, -3px); }
+
+    /* RIGHT — info panel */
+    .contact-info {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 80px 64px;
+      overflow: hidden;
+    }
+
+    /* Ghost AMV logo watermark */
+    .contact-amv-ghost {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .contact-amv-ghost img {
+      width: clamp(200px, 40%, 340px);
+      opacity: 0.04;
+      filter: brightness(0);
+    }
+
+    /* Main contact block */
+    .contact-block {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0;
+    }
+
+    .contact-eyebrow {
+      font-family: var(--font-body);
+      font-size: 0.62rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--green, #5f7e5d);
+      margin-bottom: 20px;
+    }
+
+    .contact-headline {
+      font-family: var(--font-cond);
+      font-size: clamp(2.8rem, 4.5vw, 4.2rem);
+      font-weight: 900;
+      color: var(--black);
+      letter-spacing: -0.02em;
+      line-height: 0.92;
+      margin-bottom: 40px;
+    }
+
+    /* Divider */
+    .contact-divider {
+      width: 40px;
+      height: 1px;
+      background: rgba(26,26,24,0.25);
+      margin: 0 auto 36px;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .contact-link {
+      display: block;
+      font-family: var(--font-body);
+      font-size: 0.82rem;
+      font-weight: 300;
+      color: var(--black);
+      text-decoration: none;
+      letter-spacing: 0.04em;
+      opacity: 0.7;
+      transition: opacity 0.2s;
+    }
+    .contact-link:hover { opacity: 1; }
+
+    .contact-address {
+      font-family: var(--font-cond);
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--black);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      opacity: 0.4;
+      line-height: 1.6;
+      margin-bottom: 36px;
+    }
+
+    /* CTA button */
+    .contact-cta {
+      display: inline-block;
+      font-family: var(--font-cond);
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--black);
+      text-decoration: none;
+      border: 1px solid rgba(26,26,24,0.3);
+      padding: 14px 32px;
+      transition: background 0.25s, color 0.25s, border-color 0.25s;
+    }
+    .contact-cta:hover {
+      background: var(--black);
+      color: var(--cream, #faf8f4);
+      border-color: var(--black);
+    }
+
+    /* Social row */
+    .contact-social {
+      display: flex;
+      gap: 24px;
+      margin-top: 36px;
+    }
+    .contact-social-link {
+      font-family: var(--font-body);
+      font-size: 0.65rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--black);
+      opacity: 0.4;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+    .contact-social-link:hover { opacity: 1; }
+
+    /* Footer strip at bottom of right panel */
+    .contact-footer-row {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 18px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid rgba(26,26,24,0.09);
+    }
+    .contact-footer-left { display: flex; gap: 20px; align-items: center; }
+    .contact-footer-link {
+      font-family: var(--font-body);
+      font-size: 0.6rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--black);
+      opacity: 0.38;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+    .contact-footer-link:hover { opacity: 0.85; }
+
+    /* ── MOBILE ────────────────────────────────────────────────────── */
+    @media (max-width: 900px) {
+      html, body { height: auto; overflow: auto; }
+      .contact-wrap {
+        grid-template-columns: 1fr;
+        height: auto;
+      }
+      .contact-photo { height: 65vw; min-height: 280px; }
+      .contact-brochure { left: 24px; bottom: 28px; }
+      .contact-info { padding: 60px 28px 80px; }
+      .contact-headline { font-size: clamp(2.4rem, 10vw, 3.2rem); }
+    }
+  </style>
+</head>
+<body>
+
+<div class="page-curtain" id="page-curtain" aria-hidden="true"></div>
+
+<header class="nav-wrap" id="nav-wrap"><nav class="nav">
+  <a href="index.html" class="nav-logo"><img src="media/logoAMV.webp" alt="AMV" style="height:56px;width:auto;object-fit:contain;filter:brightness(0) invert(1);"/></a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="nav-link" data-i18n="nav.home">ACCUEIL</a></li>
+    <li><a href="index.html#resort" class="nav-link" data-i18n="nav.resort">LE RESORT</a></li>
+    <li><a href="projets.html" class="nav-link" data-i18n="nav.villas">LES VILLAS</a></li>
+    <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">CONTACT</a></li>
+    <li class="nav-sep">&#8212;</li>
+    <li><a href="tel:+212770000246" class="nav-link">+212 770 000 246</a></li>
+    <li><a href="index.html#contact" class="nav-link nav-cta" data-i18n="nav.cta">ETRE RAPPELE</a></li>
+  </ul>
+  <button class="nav-burger" id="nav-burger" aria-label="Menu"><span></span><span></span></button>
+</nav></header>
+
+<div class="mob-overlay" id="mob-overlay" aria-hidden="true">
+  <button class="mob-close" id="mob-close" aria-label="Fermer">&#10005;</button>
+  <ul class="mob-links">
+    <li><a href="index.html" class="mob-link" data-i18n="mob.home">Accueil</a></li>
+    <li><a href="index.html#resort" class="mob-link" data-i18n="mob.resort">Le Resort</a></li>
+    <li><a href="projets.html" class="mob-link" data-i18n="mob.villas">Les Villas</a></li>
+    <li><a href="contact.html" class="mob-link" data-i18n="mob.contact">Contact</a></li>
+    <li><a href="tel:+212770000246" class="mob-link">+212 770 000 246</a></li>
+  </ul>
+</div>
+
+<main class="contact-wrap">
+
+  <!-- ── LEFT: full-bleed photo ── -->
+  <div class="contact-photo">
+    <img src="media/5-768x433.jpg" alt="Atlas Mountain View — Marrakech" />
+
+    <!-- Brochure request card -->
+    <div class="contact-brochure">
+      <p class="contact-brochure__title">Recevoir la brochure</p>
+      <form class="brochure-form" id="brochure-form">
+        <div class="brochure-input-row">
+          <input type="email" id="brochure-email" placeholder="VOTRE EMAIL" class="brochure-input" required />
+          <button type="submit" class="brochure-btn" aria-label="Envoyer">&#8594;</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ── RIGHT: info panel ── -->
+  <div class="contact-info">
+
+    <!-- Ghost logo watermark -->
+    <div class="contact-amv-ghost" aria-hidden="true">
+      <img src="media/logoAMV.webp" alt="" />
+    </div>
+
+    <!-- Main content -->
+    <div class="contact-block">
+      <span class="contact-eyebrow">Atlas Mountain View &mdash; Marrakech</span>
+
+      <h1 class="contact-headline">Prenons<br>contact</h1>
+
+      <div class="contact-divider"></div>
+
+      <div class="contact-details">
+        <a href="tel:+212770000246" class="contact-link">+212 770 000 246</a>
+        <a href="mailto:contact@atlasmountainview.com" class="contact-link">contact@atlasmountainview.com</a>
+        <a href="https://wa.me/212770000246" class="contact-link" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+
+      <p class="contact-address">Route de l'Ourika<br>Marrakech, Maroc</p>
+
+      <a href="index.html#contact" class="contact-cta">Être rappelé &rarr;</a>
+
+      <div class="contact-social">
+        <a href="#" class="contact-social-link">Instagram</a>
+        <a href="#" class="contact-social-link">Facebook</a>
+        <a href="#" class="contact-social-link">YouTube</a>
+      </div>
+    </div>
+
+    <!-- Footer strip -->
+    <div class="contact-footer-row">
+      <div class="contact-footer-left">
+        <a href="projets.html" class="contact-footer-link">Les Villas</a>
+        <a href="#" class="contact-footer-link">Mentions légales</a>
+      </div>
+      <span class="contact-footer-link">Atlas Mountain View &copy; 2025</span>
+    </div>
+
+  </div>
+
+</main>
+
+<script src="script.js"></script>
+<script>
+  document.getElementById('brochure-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var email = document.getElementById('brochure-email').value;
+    if (email) {
+      this.innerHTML = '<p style="font-family:var(--font-body);font-size:0.72rem;color:var(--black);opacity:0.6;letter-spacing:0.06em;">Merci&nbsp;! Vous recevrez la brochure sous peu.</p>';
+    }
+  });
+</script>
+</body>
+</html>
